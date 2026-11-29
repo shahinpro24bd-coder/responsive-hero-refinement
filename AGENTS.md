@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Site content
+- The public pages are the static HTML files in `src/site/`, rendered through `src/lib/site-content/` with text keyed by hash of the source string; after editing page text, regenerate `fallback.generated.json` so every key has every published language, because missing keys silently fall back to source text.
+- Published languages are English and Bangla (`SITE_LANGS` in `server.ts`); they must match `public/js/i18n.js` flags/names and the `html[lang="bn"]` font rules (Noto Sans Bengali), so the design stays identical across languages.
+- The site belongs to Prof. Dr. Md. Shaheen Reza Chowdhury (ophthalmologist, Dhaka); no content from the previous doctor template may return — `external-assets.test.ts` bans it.
+- Home and Videos page videos are the doctor's YouTube videos, embedded only after Play (`data-reel-yt` / `data-yt`), because no self-hosted video files exist.
+- All images, posters and videos are self-hosted under `public/`; never reference hosting-platform CDN URLs, because the site must carry no platform branding.
