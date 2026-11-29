@@ -304,3 +304,26 @@ body.service-premium .ser11,
 body.service-premium .ser13,
 body.service-premium .ser15,
 body.service-premium .ser5{unicode-bidi:plaintext}
+
+/* ===== Service card redesign: framed photo, gold number tab, pill action ===== */
+body.service-premium .ser6{gap:32px}
+body.service-premium .ser7{padding:12px;border-radius:24px;background:#fff;border:1px solid rgba(191,148,86,.2);box-shadow:0 18px 40px -30px rgba(60,40,15,.35)}
+body.service-premium .ser7::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(140deg,rgba(191,148,86,.7),transparent 40%,transparent 60%,rgba(191,148,86,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .45s ease;pointer-events:none}
+body.service-premium .ser7:hover::before{opacity:1}
+body.service-premium .ser7:hover{transform:translateY(-6px);box-shadow:0 30px 60px -28px rgba(148,110,55,.45)}
+body.service-premium .ser8{height:240px;border-radius:16px;overflow:visible}
+body.service-premium .ser9{border-radius:16px}
+body.service-premium .ser8::after{border-radius:16px;height:55%;background:linear-gradient(to top,rgba(30,24,14,.5),transparent)}
+body.service-premium .ser8::before{top:auto;bottom:-18px;left:22px;z-index:3;width:46px;height:46px;padding:0;display:grid;place-items:center;border-radius:14px;border:3px solid #fff;background:#BF9456;color:#fff;font-size:.95rem;letter-spacing:0;backdrop-filter:none;box-shadow:0 10px 20px -8px rgba(120,80,30,.55);transition:transform .4s ease}
+body.service-premium .ser7:hover .ser8::before{transform:rotate(-6deg) scale(1.06)}
+body.service-premium .ser7:hover .ser9{transform:scale(1.04)}
+body.service-premium .ser10{padding:34px 14px 10px;background:transparent}
+body.service-premium .ser11{font-size:1.32rem;margin-bottom:10px}
+body.service-premium .ser12{width:40px;height:3px}
+body.service-premium .ser13{font-size:.92rem;line-height:1.7;margin-bottom:22px}
+body.service-premium .ser16{align-self:flex-start;margin-top:auto;padding:8px 8px 8px 18px;border:1px solid rgba(191,148,86,.35);border-radius:999px;gap:14px;background:#fbf6ee;letter-spacing:1.5px;transition:background .3s ease,color .3s ease,border-color .3s ease}
+body.service-premium .ser16 .ser17::after{content:""}
+body.service-premium .ser16::after{content:"→";display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#BF9456;color:#fff;font-size:.9rem;letter-spacing:0;transition:transform .3s ease}
+body.service-premium .ser16:hover{background:#BF9456;color:#fff;border-color:#BF9456}
+body.service-premium .ser16:hover::after{background:#fff;color:#BF9456;transform:translateX(3px)}
+@media(max-width:480px){body.service-premium .ser8{height:200px}body.service-premium .ser10{padding:32px 8px 6px}}
