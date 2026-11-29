@@ -2170,7 +2170,7 @@ html[lang="bn"] .hero-reference-word {
     .hero-reference-scroll { display: none; }
     .hero-reference-copy { bottom: 64px; }
     .hero-reference-proof { bottom: 64px; }
-    .hero-reference-doctor { max-height: 84%; }
+    .hero-reference-doctor { width: auto; height: 760px; max-height: none; /* image has ~25% empty space on top */ }
 }
 
 @media (max-width: 620px) {
@@ -2193,4 +2193,17 @@ html[lang="bn"] .hero-reference-word {
     .hero-reference { min-height: 720px; }
     .hero-reference-copy { top: 40px; }
     .hero-reference-doctor { bottom: 114px; max-height: 44%; }
+}
+
+@media (min-width: 1200px) {
+    .hero-reference-doctor { height: calc(clamp(680px, 48vw, 780px) * 1.12); }
+}
+@media (min-width: 981px) and (max-width: 1199px) {
+    .hero-reference-doctor { height: 640px; }
+}
+@media (max-width: 620px) {
+    .hero-reference-doctor { width: auto; height: 470px; max-height: none; }
+}
+@media (max-width: 380px) {
+    .hero-reference-doctor { height: 430px; }
 }
